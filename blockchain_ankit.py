@@ -3,8 +3,8 @@ import hashlib
 import datetime
 
 # Streamlit App Title
-st.set_page_config(page_title="Blockchain Ledger - Ankit", layout="wide")
-st.title("🧱 Blockchain Ledger - Ankit")
+st.set_page_config(page_title="Blockchain Ledger ", layout="wide")
+st.title("🧱 Blockchain Ledger")
 
 # Initialize session state
 if "previous_hash" not in st.session_state:
